@@ -1,0 +1,13 @@
+D1={1:'one',2:'two',3:'three',4:'four',5:'five'}
+D2={6:'six'}
+L1=[1,2,3,4]
+print(D1.update(D2))
+print(D1.get(1))
+print(dict.fromkeys(L1,'hecker'))
+print(D1.items())
+print(D1.pop(1))
+print(D1)
+print(D1.popitem())
+print(D1)
+print(D1.clear())
+print(D1)

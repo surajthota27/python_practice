@@ -1,0 +1,5 @@
+t1=(1,2,3,4,5,6,7)
+print(t1[4])
+print(t1[1:3])
+print(id(t1))
+print(id(t1[1:3]))

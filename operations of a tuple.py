@@ -1,0 +1,5 @@
+T1=(1,2,3,4,5,6)
+print(T1+T1)
+print(id(T1))
+print(id(T1+T1))
+print(T1*3)

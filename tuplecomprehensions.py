@@ -1,0 +1,10 @@
+t1=(x for x in range(2,5))
+t2=tuple(t1)
+#print(t2)
+#print(type(t1))
+#print(type(t2))
+
+t3=(*(x.lower() for x in 'PYTHON'),)
+#print(type(t3))
+t4=tuple(x for x in 'ab@#12cd' if x in ('a','b','c','d'))
+print(t4)
